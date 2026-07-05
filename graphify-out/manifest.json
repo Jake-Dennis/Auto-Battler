@@ -1,0 +1,352 @@
+{
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.gitnexus\\meta.json": {
+    "mtime": 1783050192.1496668,
+    "ast_hash": "5a4c5dd44c721781e519984eaa61b0d6",
+    "semantic_hash": "5a4c5dd44c721781e519984eaa61b0d6"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.gitnexus\\parse-cache\\index.json": {
+    "mtime": 1783050192.151172,
+    "ast_hash": "14dc74c0d93e730dd4581dcbd8429927",
+    "semantic_hash": "14dc74c0d93e730dd4581dcbd8429927"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.graphify_detect.json": {
+    "mtime": 1783169513.5056472,
+    "ast_hash": "f03215fd9b5e2a41dfbfbcb4647eac6a",
+    "semantic_hash": "f03215fd9b5e2a41dfbfbcb4647eac6a"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\setup.sh": {
+    "mtime": 1783168054.2229233,
+    "ast_hash": "eb1384707f6e5f24470a82bddd29740f",
+    "semantic_hash": "eb1384707f6e5f24470a82bddd29740f"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.claude\\skills\\gitnexus\\gitnexus-cli\\SKILL.md": {
+    "mtime": 1783050192.273507,
+    "ast_hash": "bca15ac98978bcb389d17dfc58c53073",
+    "semantic_hash": "bca15ac98978bcb389d17dfc58c53073"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.claude\\skills\\gitnexus\\gitnexus-debugging\\SKILL.md": {
+    "mtime": 1783050192.2688477,
+    "ast_hash": "c7284b8f06cb8323f572564363df59e2",
+    "semantic_hash": "c7284b8f06cb8323f572564363df59e2"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.claude\\skills\\gitnexus\\gitnexus-exploring\\SKILL.md": {
+    "mtime": 1783050192.2678394,
+    "ast_hash": "680f3e0bef0d75b4e82b461715213126",
+    "semantic_hash": "680f3e0bef0d75b4e82b461715213126"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.claude\\skills\\gitnexus\\gitnexus-guide\\SKILL.md": {
+    "mtime": 1783050192.2719896,
+    "ast_hash": "c8ce78c2629569bc68d6b64e17876a73",
+    "semantic_hash": "c8ce78c2629569bc68d6b64e17876a73"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.claude\\skills\\gitnexus\\gitnexus-impact-analysis\\SKILL.md": {
+    "mtime": 1783050192.2699668,
+    "ast_hash": "f8b8d25ad42baa867a37791ee09f106e",
+    "semantic_hash": "f8b8d25ad42baa867a37791ee09f106e"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.claude\\skills\\gitnexus\\gitnexus-refactoring\\SKILL.md": {
+    "mtime": 1783050192.2714715,
+    "ast_hash": "0aa71f59df2ab5108e90c3337d37e84f",
+    "semantic_hash": "0aa71f59df2ab5108e90c3337d37e84f"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes.md": {
+    "mtime": 1783167948.0358534,
+    "ast_hash": "5c073253a72ba9b233221bbe7662f1e4",
+    "semantic_hash": "5c073253a72ba9b233221bbe7662f1e4"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\coding-agents\\code-planner\\SKILL.md": {
+    "mtime": 1783166459.8120694,
+    "ast_hash": "51628c71a81b90a35d0c4135cee288ab",
+    "semantic_hash": "51628c71a81b90a35d0c4135cee288ab"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\coding-agents\\code-reviewer\\SKILL.md": {
+    "mtime": 1783166459.8358989,
+    "ast_hash": "048bf3ba218243bb48629107f7fc4bba",
+    "semantic_hash": "048bf3ba218243bb48629107f7fc4bba"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\coding-agents\\deep-worker\\SKILL.md": {
+    "mtime": 1783166459.790489,
+    "ast_hash": "c2229ea1defcbe5b8efd36b4c61ff678",
+    "semantic_hash": "c2229ea1defcbe5b8efd36b4c61ff678"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\coding-agents\\ultrawork\\SKILL.md": {
+    "mtime": 1783166459.8564527,
+    "ast_hash": "b15d154098ccf4e92e21a41d86051057",
+    "semantic_hash": "b15d154098ccf4e92e21a41d86051057"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\graphify\\SKILL.md": {
+    "mtime": 1783166466.0362585,
+    "ast_hash": "cb40efafec0a307db43b92c58a9e4c84",
+    "semantic_hash": "cb40efafec0a307db43b92c58a9e4c84"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-4-animation-troubleshooting\\SKILL.md": {
+    "mtime": 1783167862.8356533,
+    "ast_hash": "8e1e2ffb80852df6edb1171949056ec8",
+    "semantic_hash": "8e1e2ffb80852df6edb1171949056ec8"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-4-development\\SKILL.md": {
+    "mtime": 1783167862.8136194,
+    "ast_hash": "e6fc040d5c4a5c2106da9a005945d0e4",
+    "semantic_hash": "e6fc040d5c4a5c2106da9a005945d0e4"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-4-development\\references\\animation-hud-patterns.md": {
+    "mtime": 1783167862.8136194,
+    "ast_hash": "d22bf7c37880ff8dd46704f2e0ee17f8",
+    "semantic_hash": "d22bf7c37880ff8dd46704f2e0ee17f8"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-4-development\\references\\godot4-pitfalls.md": {
+    "mtime": 1783167862.796853,
+    "ast_hash": "166bcd9bec006e5f96a25f9a0db2e563",
+    "semantic_hash": "166bcd9bec006e5f96a25f9a0db2e563"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-4-development\\references\\tscn-format-reference.md": {
+    "mtime": 1783167862.8037584,
+    "ast_hash": "81183619e269cb652762f811a10c9c4a",
+    "semantic_hash": "81183619e269cb652762f811a10c9c4a"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-4-game-dev\\SKILL.md": {
+    "mtime": 1783167862.682191,
+    "ast_hash": "fb5d645231ff7ca9b0af98aa987d8e4e",
+    "semantic_hash": "fb5d645231ff7ca9b0af98aa987d8e4e"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-4-game-dev\\references\\animated-sprite-patterns.md": {
+    "mtime": 1783167862.7078736,
+    "ast_hash": "df33380ec2c492b21aaaef13e92daf3a",
+    "semantic_hash": "df33380ec2c492b21aaaef13e92daf3a"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-4-game-dev\\references\\collision-and-zorder-patterns.md": {
+    "mtime": 1783167862.6942492,
+    "ast_hash": "a42e8f9cf943d7e4bb79013914c08476",
+    "semantic_hash": "a42e8f9cf943d7e4bb79013914c08476"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-autobattler\\SKILL.md": {
+    "mtime": 1783167862.6539724,
+    "ast_hash": "ba05eb4267ef87cd8cb85898c8e85bef",
+    "semantic_hash": "ba05eb4267ef87cd8cb85898c8e85bef"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-autobattler\\references\\collision-animation-troubleshooting.md": {
+    "mtime": 1783167862.578941,
+    "ast_hash": "add13ec6925fb823055e9c4821b52380",
+    "semantic_hash": "add13ec6925fb823055e9c4821b52380"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-autobattler\\references\\currency-shop-click-patterns.md": {
+    "mtime": 1783167862.6011415,
+    "ast_hash": "889f52bea88eb40cb461486699aaa95c",
+    "semantic_hash": "889f52bea88eb40cb461486699aaa95c"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-autobattler\\references\\floor-looping-death-respawn.md": {
+    "mtime": 1783167862.566946,
+    "ast_hash": "777554cfb57cbed7b184256bea21a2fd",
+    "semantic_hash": "777554cfb57cbed7b184256bea21a2fd"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-autobattler\\references\\floor-selector-and-canvaslayer-anchors.md": {
+    "mtime": 1783167862.5870266,
+    "ast_hash": "bc74a8840ab29d8608a9fe4de74b27ea",
+    "semantic_hash": "bc74a8840ab29d8608a9fe4de74b27ea"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-autobattler\\references\\hermes-autobattler.md": {
+    "mtime": 1783167862.6273136,
+    "ast_hash": "80e61c21c5073694725d0f9065f2c269",
+    "semantic_hash": "80e61c21c5073694725d0f9065f2c269"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-autobattler\\references\\hero-knight-sprites.md": {
+    "mtime": 1783167862.6412694,
+    "ast_hash": "875f2b9a1e558ac17896270b2ca0b6f2",
+    "semantic_hash": "875f2b9a1e558ac17896270b2ca0b6f2"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-autobattler\\references\\login-save-system.md": {
+    "mtime": 1783167862.6167166,
+    "ast_hash": "45115984c48f13c4beff182385983e0f",
+    "semantic_hash": "45115984c48f13c4beff182385983e0f"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-autobattler\\references\\ui-theming-palette.md": {
+    "mtime": 1783167862.6539724,
+    "ast_hash": "d061c768c6cc578a9867a4de6c87e584",
+    "semantic_hash": "d061c768c6cc578a9867a4de6c87e584"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-engine-docs\\SKILL.md": {
+    "mtime": 1783167862.763398,
+    "ast_hash": "ff4b00655ae843d9d632b6a9a54d9783",
+    "semantic_hash": "ff4b00655ae843d9d632b6a9a54d9783"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-project-setup\\SKILL.md": {
+    "mtime": 1783167862.7312553,
+    "ast_hash": "11a09ef8f52a8d5ce5f16b0eacdcfbe4",
+    "semantic_hash": "11a09ef8f52a8d5ce5f16b0eacdcfbe4"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\godot-project-setup\\references\\autobattler-architecture.md": {
+    "mtime": 1783167862.7403119,
+    "ast_hash": "89e960052a321b498f7ea4469b30fe26",
+    "semantic_hash": "89e960052a321b498f7ea4469b30fe26"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\.hermes\\skills\\software-development\\systematic-debugging\\SKILL.md": {
+    "mtime": 1783167862.8565378,
+    "ast_hash": "67c28c88ba9a50d34f030f4c0516fd8b",
+    "semantic_hash": "67c28c88ba9a50d34f030f4c0516fd8b"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\AGENTS.md": {
+    "mtime": 1783050192.2652843,
+    "ast_hash": "f5fa1acce69d53f5c6d837b070c64d11",
+    "semantic_hash": "f5fa1acce69d53f5c6d837b070c64d11"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\CLAUDE.md": {
+    "mtime": 1783050192.2667918,
+    "ast_hash": "f5fa1acce69d53f5c6d837b070c64d11",
+    "semantic_hash": "f5fa1acce69d53f5c6d837b070c64d11"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\Hero Knight\\License.txt": {
+    "mtime": 1783050425.7705307,
+    "ast_hash": "4f680e8691fcfc2ab9e01a9c92711800",
+    "semantic_hash": "4f680e8691fcfc2ab9e01a9c92711800"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\public-license.txt": {
+    "mtime": 1783051721.6796846,
+    "ast_hash": "e4dc9168d0edc5edd5aae07392aad983",
+    "semantic_hash": "e4dc9168d0edc5edd5aae07392aad983"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\godot-copy-all-errors-5ab5055222311666b16982270e1fac051cdd17aa\\README.md": {
+    "mtime": 1783018686.105962,
+    "ast_hash": "a07145a1fea2dce7a64d788a3dfcef80",
+    "semantic_hash": "a07145a1fea2dce7a64d788a3dfcef80"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\Hero Knight\\Sprites\\Attack1.png": {
+    "mtime": 1783050425.7735803,
+    "ast_hash": "919f5e631f72d06d8e28a4d6152a92c1",
+    "semantic_hash": "919f5e631f72d06d8e28a4d6152a92c1"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\Hero Knight\\Sprites\\Attack2.png": {
+    "mtime": 1783050425.7746215,
+    "ast_hash": "c46b4d2245c898885e1b4f40a1780a49",
+    "semantic_hash": "c46b4d2245c898885e1b4f40a1780a49"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\Hero Knight\\Sprites\\Death.png": {
+    "mtime": 1783050425.7766278,
+    "ast_hash": "5114cf4f8e82473bbcd0c644229c06aa",
+    "semantic_hash": "5114cf4f8e82473bbcd0c644229c06aa"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\Hero Knight\\Sprites\\Fall.png": {
+    "mtime": 1783050425.7773192,
+    "ast_hash": "7b69c1ca1962e5d356ee50282d2a1aae",
+    "semantic_hash": "7b69c1ca1962e5d356ee50282d2a1aae"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\Hero Knight\\Sprites\\Idle.png": {
+    "mtime": 1783050425.7788384,
+    "ast_hash": "94e0929833de588eed394c1360d568fe",
+    "semantic_hash": "94e0929833de588eed394c1360d568fe"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\Hero Knight\\Sprites\\Jump.png": {
+    "mtime": 1783050425.7803566,
+    "ast_hash": "5e16e393c1ece486baf8106bdcd90152",
+    "semantic_hash": "5e16e393c1ece486baf8106bdcd90152"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\Hero Knight\\Sprites\\Run.png": {
+    "mtime": 1783050425.7813637,
+    "ast_hash": "1a3e5431b2d40a70e929858164ee1924",
+    "semantic_hash": "1a3e5431b2d40a70e929858164ee1924"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\Hero Knight\\Sprites\\Take Hit.png": {
+    "mtime": 1783050425.7823646,
+    "ast_hash": "1f56d745498f25e4cda4c87121af6d86",
+    "semantic_hash": "1f56d745498f25e4cda4c87121af6d86"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\candleA_01.png": {
+    "mtime": 1783051721.664544,
+    "ast_hash": "589a1fb128c16c9ddb40229fa9f71bd2",
+    "semantic_hash": "589a1fb128c16c9ddb40229fa9f71bd2"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\candleA_02.png": {
+    "mtime": 1783051721.666055,
+    "ast_hash": "adc4d2e9fa5470e955ad4d9ee4087075",
+    "semantic_hash": "adc4d2e9fa5470e955ad4d9ee4087075"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\candleA_03.png": {
+    "mtime": 1783051721.66706,
+    "ast_hash": "0df24c01b76b08a6cdd7385215449687",
+    "semantic_hash": "0df24c01b76b08a6cdd7385215449687"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\candleA_04.png": {
+    "mtime": 1783051721.667605,
+    "ast_hash": "581dbe4a342827e1434d9c98a71ad870",
+    "semantic_hash": "581dbe4a342827e1434d9c98a71ad870"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\candleB_01.png": {
+    "mtime": 1783051721.6691186,
+    "ast_hash": "bfe51d7df6a4bdba673c8d1a2bc28eff",
+    "semantic_hash": "bfe51d7df6a4bdba673c8d1a2bc28eff"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\candleB_02.png": {
+    "mtime": 1783051721.6691186,
+    "ast_hash": "71481bdac881639f93edfce208c870c1",
+    "semantic_hash": "71481bdac881639f93edfce208c870c1"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\candleB_03.png": {
+    "mtime": 1783051721.6701279,
+    "ast_hash": "826a9292d554b598a0e7e78ce9a1c311",
+    "semantic_hash": "826a9292d554b598a0e7e78ce9a1c311"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\candleB_04.png": {
+    "mtime": 1783051721.6716356,
+    "ast_hash": "7039405c0ab4306b6b110225d36d6547",
+    "semantic_hash": "7039405c0ab4306b6b110225d36d6547"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\decorative.png": {
+    "mtime": 1783051721.6726437,
+    "ast_hash": "50928e84ed68cb0e85683147cb6ef272",
+    "semantic_hash": "50928e84ed68cb0e85683147cb6ef272"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\mainlevbuild.png": {
+    "mtime": 1783051721.673148,
+    "ast_hash": "e4887b95e42dc59e6b99ae0b4e4895c8",
+    "semantic_hash": "e4887b95e42dc59e6b99ae0b4e4895c8"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\spike_0.png": {
+    "mtime": 1783051721.6811893,
+    "ast_hash": "83312f036daa1601f3fef6a1471484b7",
+    "semantic_hash": "83312f036daa1601f3fef6a1471484b7"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\spike_1.png": {
+    "mtime": 1783051721.6827,
+    "ast_hash": "6fe81486c96b179682821967435bb443",
+    "semantic_hash": "6fe81486c96b179682821967435bb443"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\spike_2.png": {
+    "mtime": 1783051721.6837065,
+    "ast_hash": "3ef1f0a17e6867f4819e1d7f6c0ef2d2",
+    "semantic_hash": "3ef1f0a17e6867f4819e1d7f6c0ef2d2"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\spike_3.png": {
+    "mtime": 1783051721.6852124,
+    "ast_hash": "42770eae54c8631f89ee3f6a9ff3e95e",
+    "semantic_hash": "42770eae54c8631f89ee3f6a9ff3e95e"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\spike_4.png": {
+    "mtime": 1783051721.686218,
+    "ast_hash": "fce5afa232eb775d036a3e88073618b6",
+    "semantic_hash": "fce5afa232eb775d036a3e88073618b6"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\torch_1.png": {
+    "mtime": 1783051721.686218,
+    "ast_hash": "cd23e9b9ce650254e9fdb2f57d216d73",
+    "semantic_hash": "cd23e9b9ce650254e9fdb2f57d216d73"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\torch_2.png": {
+    "mtime": 1783051721.6882503,
+    "ast_hash": "8f8f13c62d717146d58fe986b0b8b567",
+    "semantic_hash": "8f8f13c62d717146d58fe986b0b8b567"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\torch_3.png": {
+    "mtime": 1783051721.6887624,
+    "ast_hash": "4209081379d95af201ca2c76d317ab13",
+    "semantic_hash": "4209081379d95af201ca2c76d317ab13"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\assets\\RF_Catacombs_v1.0\\torch_4.png": {
+    "mtime": 1783051721.6887624,
+    "ast_hash": "16edc35e35468a4f24b2004097d143ef",
+    "semantic_hash": "16edc35e35468a4f24b2004097d143ef"
+  },
+  "C:\\Users\\JakeP\\Documents\\hermes-game\\icon.svg": {
+    "mtime": 1783004900.756173,
+    "ast_hash": "a16f2eed1b4496c4abf03d329708ba09",
+    "semantic_hash": "a16f2eed1b4496c4abf03d329708ba09"
+  }
+}

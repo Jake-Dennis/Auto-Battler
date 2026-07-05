@@ -13,15 +13,16 @@ func _ready():
 	set_process_input(true)
 
 func _draw_screen():
-	# Remove old display if refreshing
 	for child in get_children():
 		child.queue_free()
 	await get_tree().process_frame
 	clickable_areas.clear()
 
-	# Dark overlay
+	var DARK = Color(0.04, 0.035, 0.05)
+	var GOLD = Color(0.55, 0.38, 0.12)
+
 	var overlay = ColorRect.new()
-	overlay.color = Color(0, 0, 0, 0.6)
+	overlay.color = Color(DARK.r, DARK.g, DARK.b, 0.94)
 	overlay.anchors_preset = Control.PRESET_FULL_RECT
 	add_child(overlay)
 
@@ -40,7 +41,7 @@ func _draw_screen():
 	hint.offset_right = 200.0
 	hint.offset_bottom = -40.0
 	hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	hint.add_theme_color_override("font_color", Color(0.5, 0.5, 0.6))
+	hint.add_theme_color_override("font_color", Color(0.4, 0.35, 0.25))
 	hint.add_theme_font_size_override("font_size", 11)
 	add_child(hint)
 
@@ -49,18 +50,42 @@ func _draw_inventory_mode():
 	if not is_instance_valid(player_ref):
 		return
 
-	# Title
+	var GOLD = Color(0.55, 0.38, 0.12)
+	var DARK = Color(0.04, 0.035, 0.05)
+
+	# Title bar
+	var title_bg = ColorRect.new()
+	title_bg.color = Color(0.08, 0.06, 0.04)
+	title_bg.anchor_left = 0.5
+	title_bg.anchor_top = 0.0
+	title_bg.offset_left = -200.0
+	title_bg.offset_top = 8.0
+	title_bg.offset_right = 200.0
+	title_bg.offset_bottom = 42.0
+	add_child(title_bg)
+
+	var title_gold = ColorRect.new()
+	title_gold.color = GOLD
+	title_gold.anchor_left = 0.5
+	title_gold.anchor_top = 0.0
+	title_gold.offset_left = -200.0
+	title_gold.offset_top = 8.0
+	title_gold.offset_right = 200.0
+	title_gold.offset_bottom = 10.0
+	add_child(title_gold)
+
 	var title = Label.new()
-	title.text = "INVENTORY (%d items)" % player_ref.inventory.size()
+	title.text = "◆  I N V E N T O R Y  (%d)  ◆" % player_ref.inventory.size()
 	title.anchor_left = 0.5
 	title.anchor_top = 0.0
-	title.offset_left = -200.0
-	title.offset_top = 20.0
-	title.offset_right = 200.0
-	title.offset_bottom = 50.0
+	title.offset_left = -190.0
+	title.offset_top = 12.0
+	title.offset_right = 190.0
+	title.offset_bottom = 40.0
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	title.add_theme_color_override("font_color", Color(1, 0.9, 0.2))
-	title.add_theme_font_size_override("font_size", 20)
+	title.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	title.add_theme_color_override("font_color", GOLD)
+	title.add_theme_font_size_override("font_size", 16)
 	add_child(title)
 
 	if player_ref.inventory.size() == 0:
@@ -158,26 +183,56 @@ func _draw_equipment_mode():
 	if not is_instance_valid(player_ref):
 		return
 
+	var GOLD = Color(0.55, 0.38, 0.12)
+
+	var title_bg = ColorRect.new()
+	title_bg.color = Color(0.08, 0.06, 0.04)
+	title_bg.anchor_left = 0.5
+	title_bg.anchor_top = 0.0
+	title_bg.offset_left = -200.0
+	title_bg.offset_top = 8.0
+	title_bg.offset_right = 200.0
+	title_bg.offset_bottom = 42.0
+	add_child(title_bg)
+
+	var title_gold = ColorRect.new()
+	title_gold.color = GOLD
+	title_gold.anchor_left = 0.5
+	title_gold.anchor_top = 0.0
+	title_gold.offset_left = -200.0
+	title_gold.offset_top = 8.0
+	title_gold.offset_right = 200.0
+	title_gold.offset_bottom = 10.0
+	add_child(title_gold)
+
 	var title = Label.new()
-	title.text = "EQUIPMENT"
+	title.text = "◆  E Q U I P M E N T  ◆"
 	title.anchor_left = 0.5
 	title.anchor_top = 0.0
-	title.offset_left = -200.0
-	title.offset_top = 20.0
-	title.offset_right = 200.0
-	title.offset_bottom = 50.0
+	title.offset_left = -190.0
+	title.offset_top = 12.0
+	title.offset_right = 190.0
+	title.offset_bottom = 40.0
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	title.add_theme_color_override("font_color", Color(1, 0.9, 0.2))
-	title.add_theme_font_size_override("font_size", 20)
+	title.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	title.add_theme_color_override("font_color", GOLD)
+	title.add_theme_font_size_override("font_size", 16)
 	add_child(title)
 
-	var slot_order = ["head", "chest", "weapon", "accessory", "feet"]
+	var slot_order = [
+		"head", "chest", "hands", "legs",
+		"feet", "main_hand", "off_hand", "cape",
+		"necklace", "belt", "ring1", "ring2",
+		"earring1", "earring2",
+	]
 	var slot_positions = {
-		"head": Vector2(120, 80),
-		"chest": Vector2(320, 80),
-		"weapon": Vector2(520, 80),
-		"accessory": Vector2(220, 210),
-		"feet": Vector2(420, 210),
+		"head": Vector2(60, 70), "chest": Vector2(260, 70),
+		"hands": Vector2(460, 70), "legs": Vector2(660, 70),
+		"feet": Vector2(60, 190), "main_hand": Vector2(260, 190),
+		"off_hand": Vector2(460, 190), "cape": Vector2(660, 190),
+		"necklace": Vector2(60, 310), "belt": Vector2(260, 310),
+		"ring1": Vector2(460, 310), "ring2": Vector2(660, 310),
+		"earring1": Vector2(260, 430), "earring2": Vector2(460, 430),
 	}
 	var vp = get_viewport().get_visible_rect().size
 	var offset_x = (vp.x - 640) / 2

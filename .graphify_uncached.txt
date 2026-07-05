@@ -1,0 +1,70 @@
+C:\Users\JakeP\Documents\hermes-game\.gitnexus\meta.json
+C:\Users\JakeP\Documents\hermes-game\.gitnexus\parse-cache\index.json
+C:\Users\JakeP\Documents\hermes-game\.graphify_detect.json
+C:\Users\JakeP\Documents\hermes-game\setup.sh
+C:\Users\JakeP\Documents\hermes-game\.claude\skills\gitnexus\gitnexus-cli\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.claude\skills\gitnexus\gitnexus-debugging\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.claude\skills\gitnexus\gitnexus-exploring\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.claude\skills\gitnexus\gitnexus-guide\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.claude\skills\gitnexus\gitnexus-impact-analysis\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.claude\skills\gitnexus\gitnexus-refactoring\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\coding-agents\code-planner\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\coding-agents\code-reviewer\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\coding-agents\deep-worker\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\coding-agents\ultrawork\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\graphify\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-4-animation-troubleshooting\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-4-development\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-4-development\references\animation-hud-patterns.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-4-development\references\godot4-pitfalls.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-4-development\references\tscn-format-reference.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-4-game-dev\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-4-game-dev\references\animated-sprite-patterns.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-4-game-dev\references\collision-and-zorder-patterns.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-autobattler\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-autobattler\references\collision-animation-troubleshooting.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-autobattler\references\currency-shop-click-patterns.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-autobattler\references\floor-looping-death-respawn.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-autobattler\references\floor-selector-and-canvaslayer-anchors.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-autobattler\references\hermes-autobattler.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-autobattler\references\hero-knight-sprites.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-autobattler\references\login-save-system.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-autobattler\references\ui-theming-palette.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-engine-docs\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-project-setup\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\godot-project-setup\references\autobattler-architecture.md
+C:\Users\JakeP\Documents\hermes-game\.hermes\skills\software-development\systematic-debugging\SKILL.md
+C:\Users\JakeP\Documents\hermes-game\AGENTS.md
+C:\Users\JakeP\Documents\hermes-game\CLAUDE.md
+C:\Users\JakeP\Documents\hermes-game\assets\Hero Knight\License.txt
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\public-license.txt
+C:\Users\JakeP\Documents\hermes-game\godot-copy-all-errors-5ab5055222311666b16982270e1fac051cdd17aa\README.md
+C:\Users\JakeP\Documents\hermes-game\assets\Hero Knight\Sprites\Attack1.png
+C:\Users\JakeP\Documents\hermes-game\assets\Hero Knight\Sprites\Attack2.png
+C:\Users\JakeP\Documents\hermes-game\assets\Hero Knight\Sprites\Death.png
+C:\Users\JakeP\Documents\hermes-game\assets\Hero Knight\Sprites\Fall.png
+C:\Users\JakeP\Documents\hermes-game\assets\Hero Knight\Sprites\Idle.png
+C:\Users\JakeP\Documents\hermes-game\assets\Hero Knight\Sprites\Jump.png
+C:\Users\JakeP\Documents\hermes-game\assets\Hero Knight\Sprites\Run.png
+C:\Users\JakeP\Documents\hermes-game\assets\Hero Knight\Sprites\Take Hit.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\candleA_01.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\candleA_02.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\candleA_03.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\candleA_04.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\candleB_01.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\candleB_02.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\candleB_03.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\candleB_04.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\decorative.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\mainlevbuild.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\spike_0.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\spike_1.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\spike_2.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\spike_3.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\spike_4.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\torch_1.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\torch_2.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\torch_3.png
+C:\Users\JakeP\Documents\hermes-game\assets\RF_Catacombs_v1.0\torch_4.png
+C:\Users\JakeP\Documents\hermes-game\icon.svg
